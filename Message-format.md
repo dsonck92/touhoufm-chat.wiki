@@ -167,6 +167,18 @@ Indicates a line of speech said by a person
 
     Sakuya: I wonder where Remi and Flan are tonight.
 
+RP: thought
+
+    {
+       format   : 'thought',
+       text     : '<thought>,
+       character: ['<self>',...],
+    }
+
+Indicates a thought of a person
+
+    Sakuya ~ I guess they are still outside, it is lovely weather after all
+
 RP: mood
 
     {
@@ -178,3 +190,14 @@ RP: mood
 Describes a feeling of a person
 
     Sakuya felt a bit lonely
+
+RP: Onomatopoeia
+
+    {
+       format   : 'Onomatopoeia'
+       text     : '<onomatopoeia>'
+    }
+
+Used to indicate sounds
+
+    * Knock knock *
